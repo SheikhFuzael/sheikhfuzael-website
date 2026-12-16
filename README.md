@@ -13,6 +13,7 @@ Personal website of Sheikh Fuzael Rahman. Plain HTML and CSS, no build step. Hos
 | `experience.html` | Experience |
 | `projects.html` | Projects |
 | `research.html` | Research and publications |
+| `certifications.html` | Certifications and training |
 | `about.html` | About |
 | `contact.html` | Contact and CV request |
 
@@ -23,8 +24,9 @@ Shared files live in `assets/`.
 - `sheikh-fuzael-rahman.jpg` headshot
 - `check-mate-video.jpg` poster for the Check-Mate video
 - `favicon.svg` browser tab icon
+- `certificates/` images of each certificate, opened by the View certificate links
 
-The header, closing band and footer are repeated in each page. A change to the menu or footer must be made in all six files.
+The header, closing band and footer are repeated in each page. A change to the menu or footer must be made in all seven files.
 
 ## CV requests
 
