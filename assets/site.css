@@ -325,3 +325,27 @@ footer a:hover { color: var(--accent); }
 
 .focus { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .focus li { font-family: var(--font-mono); font-size: 0.88rem; font-weight: 500; color: var(--accent); background: var(--accent-soft); border-radius: 4px; padding: 5px 10px; }
+.certs { display: grid; gap: 28px; }
+.cert-feature { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--hivis); border-radius: var(--radius); padding: 26px 28px; display: grid; grid-template-columns: 1fr auto; gap: 8px 24px; }
+.cert-feature .k { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--hivis); }
+.cert-feature h3 { font-size: 1.35rem; grid-column: 1; }
+.cert-feature .issuer { color: var(--muted); grid-column: 1; }
+.cert-feature .side { grid-column: 2; grid-row: 1 / span 3; text-align: right; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+.cert-feature .covered { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.cert-feature .covered span { font-size: 0.8rem; font-weight: 500; background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 4px 9px; }
+.cert-group h4 { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 4px; }
+.cert-list { list-style: none; margin: 0; padding: 0; }
+.cert-list li { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.cert-list li:first-child { border-top: 1px solid var(--line); }
+.cert-list .t { font-weight: 600; }
+.cert-list .m { color: var(--muted); font-size: 0.92rem; grid-column: 1; }
+.cert-list .d { font-size: 0.88rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; grid-column: 2; grid-row: 1; text-align: right; white-space: nowrap; }
+.cert-list .v, .cert-feature .v { font-size: 0.88rem; font-weight: 600; grid-column: 2; text-align: right; }
+.cert-id { font-size: 0.82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) {
+  .cert-feature { grid-template-columns: 1fr; padding: 22px; }
+  .cert-feature .side { grid-column: 1; grid-row: auto; text-align: left; align-items: flex-start; }
+  .cert-list li { grid-template-columns: 1fr; }
+  .cert-list .d, .cert-list .v { grid-column: 1; grid-row: auto; text-align: left; }
+}
+.cert-list .v:empty { display: none; }
